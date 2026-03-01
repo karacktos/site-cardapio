@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cardápio</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <h1>Cardápio</h1>
+</header>
+
+<div class="categorias">
+  <button onclick="filtrar('todos')">Todos</button>
+  <button onclick="filtrar('comidas')">Comidas</button>
+  <button onclick="filtrar('bebidas')">Bebidas</button>
+</div>
+
+<div class="produtos" id="produtos"></div>
+
+<!-- Botão carrinho -->
+<div class="btn-carrinho" onclick="abrirCarrinho()">
+  🛒 <span id="contador">0</span>
+</div>
+
+<!-- Carrinho -->
+<div class="carrinho" id="carrinho">
+  <div class="carrinho-header">
+    <h2>Seu Pedido</h2>
+    <button onclick="fecharCarrinho()">X</button>
+  </div>
+
+  <div id="listaCarrinho"></div>
+
+  <div class="carrinho-footer">
+    <h3>Total: R$ <span id="total">0</span></h3>
+    <button class="finalizar" onclick="finalizarPedido()">Finalizar no WhatsApp</button>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
